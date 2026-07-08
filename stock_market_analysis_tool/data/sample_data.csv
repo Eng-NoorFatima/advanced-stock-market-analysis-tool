@@ -1,0 +1,4 @@
+symbol,date,open,high,low,close,volume
+AAPL,2024-01-01,150,152,149,151,1000000
+AAPL,2024-01-02,151,153,150,152,1100000
+# Add more rows as needed
